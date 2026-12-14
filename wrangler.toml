@@ -31,7 +31,7 @@ id = "759be2b531d04232ac329f91683d63d1"
 
 [vars]
 API_PROVIDER = "openai"
-CHAT_MODEL = "GLM-4.7-Flash"
+CHAT_MODEL = "glm-4-flash-250414"
 I_AM_A_GENEROUS_PERSON = "true"
 MAX_HISTORY_LENGTH = "30"
 OPENAI_API_BASE = "https://open.bigmodel.cn/api/paas/v4"
