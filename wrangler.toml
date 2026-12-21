@@ -26,6 +26,3 @@ main = './dist/index.js'   # Default use of dist/index.js
 #or
 #main = './packages/apps/workers-mk2/dist/index.js'
 
-[[kv_namespaces]]
-binding = "DATABASE"
-id = "759be2b531d04232ac329f91683d63d1"
